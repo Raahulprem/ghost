@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "es2021", // Use es2021 since it's more recent and compatible with es2020 features
+    "module": "commonjs", // Use commonjs for Node.js compatibility, but you might consider 'esnext' if dynamic imports are needed
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "rootDirs": ["src"],
+    "outDir": "./dist",
+    "lib": ["es2020"], // Use the most restrictive lib version needed
+    "moduleResolution": "node",
+    "skipLibCheck": true,
+    "sourceMap": true,
+    "declaration": true,
+    "esModuleInterop": true,
+    "baseUrl": "src",
+    "types": ["node"]
+  },
+  "include": ["src/**/*"], // Optional, but helps with including all relevant source files
+  "exclude": ["node_modules", "dist"] // Optional, to avoid including output and dependencies in the compilation
+}
