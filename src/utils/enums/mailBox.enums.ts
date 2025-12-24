@@ -1,0 +1,7 @@
+export enum Status {
+  AUTH_COMPLETED = "AUTH_COMPLETED",
+  LOGGED_IN = "LOGGED_IN",
+  INACTIVE = "INACTIVE",
+  DELETED = "DELETED",
+  ACTIVE = "ACTIVE",
+}
